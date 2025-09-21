@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priodic Table</title>
+    <style>
+
+        body{
+            background-color: rgb(0, 16, 49);
+            color: white;
+        }
+
+        h1{
+            font-size: 30px;
+            color: rgb(0, 16, 49);
+            text-align: center;
+            /* margin-bottom: 60px; */
+        }
+        .h1{
+            background-color: white;
+            border-radius: 5px;
+            width: 400px;
+            height: 70px;
+            display: flex;
+            justify-self: center;
+            align-items: center;
+            /* text-align: center; */
+            margin-top: 50px;
+        }
+
+        .h11{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        td:hover{
+            transform: scale(1.5);
+        }
+
+
+
+        td{
+            border: 1px solid black;
+            border-radius: 5px;
+            padding: 10px 20px 10px 20px;
+            font-size: 20px;
+            /* color: white; */
+        }
+        td p{
+            font-size: 10px;
+        }
+        
+        td p > :first-child{
+            display: flex;
+            justify-self: flex-start;
+            
+        }
+
+        table{
+            text-align: center;
+            /* background-color:; */
+            display: flex;
+            justify-content: center;
+            margin-top: 70px;
+        }
+
+        .table2{
+            margin-top: 20px;
+        }
+
+        .empty{
+            border: none;
+        }
+
+
+        #color{
+            background-color: rgb(15, 190, 94);
+
+        }
+
+        #color2{
+            background-color: rgb(182, 61, 13);
+        }
+
+        #color3{
+            background-color: rgb(174, 12, 196);
+        }
+
+        #color4{
+            background-color: rgb(48, 121, 231);
+        }
+
+        #color5{
+            background-color: rgb(201, 124, 23);
+        }
+        #color6{
+            background-color: rgb(133, 133, 133);
+        }
+        #color7{
+            background-color: rgb(17, 119, 187);
+        }
+        #color8{
+            background-color: rgb(160, 94, 9);
+        }
+
+        #color9{
+            background-color: rgb(151, 51, 21);
+        }
+        #color10{
+            background-color: rgb(3, 134, 58);
+        }
+
+
+        @media only screen and (max-width: 1700px){
+            td{
+            border: 1px solid black;
+            border-radius: 5px;
+            padding: 5px 10px 5px 10px;
+            font-size: 14px;
+            /* color: white; */
+        }
+        td p{
+            font-size: 8px;
+        }
+        }
+
+
+    </style>
+</head>
+<body>
+
+<div class="h1">
+    <div class="h11">
+
+        
+        <h1>Priodic Table</h1>
+    </div>
+</div>
+    <table>
+        <tr>
+            <td id="color7"><p>1</p>
+                H
+                <p>Hydrogen</p>
+            </td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td id="color9">
+                <p>2</p>
+                He
+                <p>Helium</p>
+            </td>
+           
+        </tr>
+        <tr>
+            <td id="color"><p>3</p>
+                Li
+                <p>Lithium</p>
+            </td>
+            <td id="color2">
+                <p>4</p>
+                Be
+                <p>Berylium</p>
+            </td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td id="color8">
+                <p>5</p>
+                B
+                <p>Boron</p>
+            </td>
+            <td id="color7">
+                <p>6</p>
+                C 
+                <p>Carbon</p>
+            </td>
+            <td id="color7">
+                <p>7</p>
+                N 
+                <p>Nitrogen</p>
+            </td>
+            <td id="color7">
+                <p>8</p>
+                O 
+                <p>Oxygen</p>
+            </td>
+            <td id="color7">
+                <p>9</p>
+                F
+                <p>Fluorine</p>
+            </td>
+            <td id="color9">
+                <p>10</p>
+                Ne
+                <p>Neon</p>
+            </td>
+        
+        </tr>
+        <tr>
+            <td id="color"><p>11</p>
+                Na
+                <p>Sodium</p>
+            </td>
+            <td id="color2">
+                <p>12</p>
+                Mg
+                <p>Magnesium</p>
+            </td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td id="color10">
+                <p>13</p>
+                Al
+                <p>Aluminium</p>
+            </td>
+            <td id="color8">
+                <p>14</p>
+                Si
+                <p>Silicon</p>
+            </td>
+            <td id="color7">
+                <p>15</p>
+                P 
+                <P>Phosphorus</P>
+            </td>
+            <td id="color7">
+                <p>16</p>
+                S 
+                <p>Sulfur</p>
+            </td>
+            <td  id="color7">
+                <p>17</p>
+                Cl
+                <p>Chlorine</p>
+            </td>
+            <td id="color9">
+                <p>18</p>
+                Ar
+                <p>Argon</p>
+            </td>
+           
+        </tr>
+        <tr>
+            <td id="color"><p>19</p>
+                P
+                <p>Potassium</p>
+            </td>
+            <td id="color2">
+                <p>20</p>
+                Ca 
+                <p>Calcium</p>
+            </td>
+            <td id="color3" id="gap">
+                <p>21</p>
+                Sc
+                <p>Scandium</p>
+            </td>
+            <td id="color3">
+                <p>22</p>
+                Ti 
+                <p>Titanium</p>
+            </td>
+            <td id="color3">
+                <p>23</p>
+                V 
+                <p>Vanadium</p>
+            </td>
+            <td id="color3">
+                <p>24</p>
+                Cr
+                <p>Chromium</p>
+            </td>
+            <td id="color3">
+                <p>25</p>
+                Mn
+                <p>Manganese</p>
+            </td>
+            <td id="color3">
+                <p>26</p>
+                Fe
+                <p>Iron</p>
+            </td>
+            <td id="color3">
+                <p>27</p>
+                Co 
+                <p>Cobalt</p>
+            </td>
+            <td id="color3">
+                <p>28</p>
+                Ni
+                <p>Nickel</p>
+            </td>
+            <td id="color3">
+                <p>29</p>
+                Cu
+                <p>Copper</p>
+            </td>
+            <td id="color3">
+                <p>30</p>
+                Zn
+                <p>Zinc</p>
+            </td>
+            <td id="color10">
+                <p>31</p>
+                Ga
+                <p>Gallium</p>
+            </td>
+            <td id="color8">
+                <p>32</p>
+                Ge
+                <p>Germanium</p>
+            </td>
+            <td id="color8">
+                <p>33</p>
+                As 
+                <p>Arsenic</p>
+            </td>
+            <td id="color7">
+                <p>34</p>
+                Se 
+                <p>Selenium</p>
+            </td>
+            <td id="color7">
+                <p>35</p>
+                Br 
+                <p>Bromine</p>
+            </td>
+            <td id="color9">
+                <p>36</p>
+                Kr
+                <p>Krypton</p>
+            </td>
+           
+        </tr>
+        <tr>
+            <td id="color"><p>37</p>
+                Rb
+                <p>Rubidium</p>
+            </td>
+            <td id="color2">
+                <p>38</p>
+                Sr 
+                <p>Strontium</p>
+            </td>
+            <td id="color3" id="gap">
+                <p>39</p>
+                Y
+                <p>Yttrium</p>
+            </td>
+            <td id="color3">
+                <p>40</p>
+                Zr
+                <p>Zirconium</p>
+            </td>
+            <td id="color3">
+                <p>41</p>
+                Nb
+                <p>Niobium</p>
+            </td>
+            <td id="color3">
+                <p>42</p>
+                Mo
+                <p>Molybdenum</p>
+            </td>
+            <td id="color3">
+                <p>43</p>
+                Tc
+                <p>Technetium</p>
+            </td>
+            <td id="color3">
+                <p>44</p>
+                Ru 
+                <p>Ruthenium</p>
+            </td>
+            <td id="color3">
+                <p>45</p>
+                Rh
+                <p>Rhodium</p>
+            </td>
+            <td id="color3">
+                <p>46</p>
+                Pd
+                <p>Palladium</p>
+            </td>
+            <td id="color3">
+                <p>47</p>
+                Ag
+                <p>Silver</p>
+            </td>
+            <td id="color3">
+                <p>48</p>
+                Cd
+                <p>Cadmium</p>
+            </td>
+            <td id="color10">
+                <p>49</p>
+                In 
+                <p>Indium</p>
+            </td>
+            <td id="color10">
+                <p>50</p>
+                Sn
+                <p>Tin</p>
+            </td>
+            <td id="color8">
+                <p>51</p>
+                Sb
+                <p>Antimony</p>
+            </td>
+            <td id="color8">
+                <p>52</p>
+                Te 
+                <p>Tellurium</p>
+            </td>
+            <td id="color7">
+                <p>53</p>
+                I
+                <p>Ietline</p>
+            </td>
+            <td id="color9">
+                <p>54</p>
+                Xe
+                <p>Xenon</p>
+            </td>
+           
+        </tr>
+        <tr>
+            <td id="color"><p>55</p>
+                Cs
+                <p>Cestium</p>
+            </td>
+            <td id="color2">
+                <p>56</p>
+                Ba 
+                <p>Barium</p>
+            </td>
+            <td id="color4" id="gap">
+                <p>57-71</p>
+            </td>
+            <td id="color3">
+                <p>72</p>
+                Hf
+                <p>Hafnium</p>
+            </td>
+            <td id="color3">
+                <p>73</p>
+                Ta 
+                <p>Tantalum</p>
+            </td>
+            <td id="color3">
+                <p>74</p>
+                W 
+                <p>Tungsten</p>
+            </td>
+            <td id="color3">
+                <p>75</p>
+                Re 
+                <p>Rhenium</p>
+            </td>
+            <td id="color3">
+                <p>76</p>
+                Os
+                <p>Osmiun</p>
+            </td>
+            <td id="color3">
+                <p>77</p>
+                Ir
+                <p>Iridium</p>
+            </td>
+            <td id="color3">
+                <p>78</p>
+                Pt
+                <p>Platinum</p>
+            </td>
+            <td id="color3">
+                <p>79</p>
+                Au
+                <p>Gold</p>
+            </td>
+            <td id="color3">
+                <p>80</p>
+                Hg
+                <p>Mercury</p>
+            </td>
+            <td id="color10">
+                <p>81</p>
+                Tl
+                <p>Thallium</p>
+            </td>
+            <td id="color10">
+                <p>82</p>
+                Pb
+                <p>Lead</p>
+            </td>
+            <td id="color10">
+                <p>83</p>
+                Bi
+                <p>Bismuth</p>
+            </td>
+            <td id="color10">
+                <p>84</p>
+                Po
+                <p>Polonium</p>
+            </td>
+            <td id="color10">
+                <p>85</p>
+                At
+                <p>Adtatine</p>
+            </td>
+            <td id="color9">
+                <p>86</p>
+                Rn
+                <p>Radon</p>
+            </td>
+           
+        </tr>
+        <tr>
+            <td id="color"><p>87</p>
+                Fr
+                <p>Francium</p>
+            </td>
+            <td id="color2">
+                <p>88</p>
+                Ra
+                <p>Radium</p>
+            </td>
+            <td id="color5" id="gap">
+                <p>89-103</p>
+            </td>
+            <td id="color3">
+                <p>104</p>
+                Rf
+                <p>Rutherfordium</p>
+            </td>
+            <td id="color3">
+                <p>104</p>
+                Db
+                <p>Dubnium</p>
+            </td>
+            <td id="color3">
+                <p>106</p>
+                Sg
+                <p>Seaborgium</p>
+            </td>
+            <td id="color3">
+                <p>107</p>
+                Bh
+                <p>Bhorium</p>
+            </td>
+            <td id="color3">
+                <p>108</p>
+                Hs
+                <p>Hassium</p>
+            </td>
+            <td id="color6">
+                <p>109</p>
+                Mt
+                <p>Meitnerium</p>
+            </td>
+            <td id="color6">
+                <p>110</p>
+                Ds
+                <p>Damstadium</p>
+            </td>
+            <td id="color6">
+                <p>111</p>
+                Rg
+                <p>Roengnium</p>
+            </td>
+            <td id="color6">
+                <p>112</p>
+                Cn
+                <p>Copernicium</p>
+            </td>
+            <td id="color6">
+                <p>113</p>
+                Uut
+                <p>Ununtinium</p>
+            </td>
+            <td id="color6">
+                <p>114</p>
+                Fl
+                <p>Flerouium</p>
+            </td>
+            <td id="color6">
+                <p>115</p>
+                Uup
+                <p>Ununpetium</p>
+            </td>
+            <td id="color6">
+                <p>116</p>
+                Lv
+                <p>Livemonium</p>
+            </td>
+            <td id="color6">
+                <p>117</p>
+                Uus
+                <p>Ununseptium</p>
+            </td>
+            <td id="color6">
+                <p>118</p>
+                Uuo
+                <p>Ununactium</p>
+            </td>
+           
+        </tr>
+</table>
+
+        <table class="table2">
+
+            <tr>
+                <td id="color4"><p>57</p>
+                    La
+                <p>Lanthanum</p>
+            </td>
+            <td id="color4">
+                <p>58</p>
+                Ce
+                <p>Cerium</p>
+            </td>
+            <td id="color4">
+                <p>59</p>
+                Pr 
+                <p>Praseodymium</p>
+            </td>
+            <td id="color4">
+                <p>60</p>
+                Nd
+                <p>Neodymium</p>
+            </td>
+            <td id="color4">
+                <p>61</p>
+                Pm
+                <p>Promethium</p>
+            </td>
+            <td id="color4">
+                <p>62</p>
+                Sm 
+                <p>Samarium</p>
+            </td>
+            <td id="color4">
+                <p>63</p>
+                Eu
+                <p>Europium</p>
+            </td>
+            <td id="color4">
+                <p>64</p>
+                Gd
+                <p>Gadolinium</p>
+            </td>
+            <td id="color4">
+                <p>65</p>
+                Tb
+                <p>Terbium</p>
+            </td>
+            <td id="color4">
+                <p>66</p>
+                Dy
+                <p>Dysprosium</p>
+            </td>
+            <td id="color4">
+                <p>67</p>
+                Ho
+                <p>Holmium</p>
+            </td>
+            <td id="color4">
+                <p>68</p>
+                Er
+                <p>Erbium</p>
+            </td>
+            <td id="color4">
+                <p>69</p>
+                Tm
+                <p>Thulium</p>
+            </td>
+            <td id="color4">
+                <p>70</p>
+                Yb
+                <p>Ytrebium</p>
+            </td>
+            <td id="color4">
+                <p>71</p>
+                Lu
+                <p>Lutetium</p>
+            </td>
+        </tr>
+        <tr>
+            <td id="color5"><p>89</p>
+                Ac
+                <p>Actinium</p>
+            </td>
+            <td id="color5">
+                <p>90</p>
+                Th 
+                <p>Thorium</p>
+            </td>
+            <td id="color5">
+                <p>91</p>
+                Pa 
+                <p>Protactinium</p>
+            </td>
+            <td id="color5">
+                <p>92</p>
+                U 
+                <p>Uranium</p>
+            </td>
+            <td id="color5">
+                <p>93</p>
+                Np
+                <p>Neptutium</p>
+            </td>
+            <td id="color5">
+                <p>94</p>
+                Pu
+                <p>Plutonium</p>
+            </td>
+            <td id="color5">
+                <p>95</p>
+                Am
+                <p>Americium</p>
+            </td>
+            <td id="color5">
+                <p>96</p>
+                Cm
+                <p>Curium</p>
+            </td>
+            <td id="color5">
+                <p>97</p>
+                Bk
+                <p>Berklium</p>
+            </td>
+            <td id="color5">
+                <p>98</p>
+                Cf
+                <p>Californium</p>
+            </td>
+            <td id="color5">
+                <p>99</p>
+                Es
+                <p>Einsteinium</p>
+            </td>
+            <td id="color5">
+                <p>100</p>
+                Fm
+                <p>Fermium</p>
+            </td>
+            <td id="color5">
+                <p>101</p>
+                Md
+                <p>Mendelevium</p>
+            </td>
+            <td id="color5">
+                <p>102</p>
+                No
+                <p>Nobelium</p>
+            </td>
+            <td id="color5">
+                <p>103</p>
+                Lr
+                <p>Lawrencium</p>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
